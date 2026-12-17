@@ -1,0 +1,13 @@
+.venv/
+chgnet_outputs/
+chgnet_high_x/
+chgnet_md/
+chgnet_*/
+chgnet_trend_*/
+chgnet_repeat_md*.log
+dft_band_centers/
+band_centers.csv
+__pycache__/
+*.pyc
+
+.DS_Store

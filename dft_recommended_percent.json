@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T10:56:24.166108+00:00",
+  "inputs": {
+    "relax_summary": "/Users/hezhifei/Desktop/molten/chgnet_trend_10_70/relax_summary.csv",
+    "md_summary": "/Users/hezhifei/Desktop/molten/chgnet_trend_10_70/md/summary.csv",
+    "dft_band_centers": "/Users/hezhifei/Desktop/molten/dft_band_centers"
+  },
+  "gates": {
+    "relax_rms_A": 0.15,
+    "relax_rms_multiple": 3.0,
+    "relax_cn3_95": 0.95,
+    "relax_cn3_90": 0.9,
+    "md_rms_A": 0.35,
+    "md_cn3_90": 0.9,
+    "md_cn3_85": 0.85,
+    "acceptable_relax_rms_A": 0.35,
+    "acceptable_relax_cn3": 0.9,
+    "acceptable_md_rms_A": 0.45,
+    "acceptable_md_cn3": 0.88
+  },
+  "by_percent": [
+    {
+      "percent": 10,
+      "relax_winner": "sc10_v00",
+      "relax_winner_RMS_A": 0.048976382243326205,
+      "relax_winner_CN3": 1.0,
+      "md_mean_RMS_A": 0.20063084062950132,
+      "md_mean_CN3": 0.9935897435897436,
+      "md_delta_RMS_A": 0.1516544583861751,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 20,
+      "relax_winner": "sc20_v02",
+      "relax_winner_RMS_A": 0.15803481759673083,
+      "relax_winner_CN3": 0.9736842105263158,
+      "md_mean_RMS_A": 0.2257498446151615,
+      "md_mean_CN3": 0.9802631578947368,
+      "md_delta_RMS_A": 0.06771502701843068,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 30,
+      "relax_winner": "sc30_v00",
+      "relax_winner_RMS_A": 0.3103521484478917,
+      "relax_winner_CN3": 0.9459459459459459,
+      "md_mean_RMS_A": 0.3915357987114063,
+      "md_mean_CN3": 0.8986486486486487,
+      "md_delta_RMS_A": 0.0811836502635146,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 40,
+      "relax_winner": "sc40_v00",
+      "relax_winner_RMS_A": 0.34228791744410003,
+      "relax_winner_CN3": 0.8611111111111112,
+      "md_mean_RMS_A": 0.4130666590734084,
+      "md_mean_CN3": 0.8541666666666667,
+      "md_delta_RMS_A": 0.07077874162930836,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 50,
+      "relax_winner": "sc50_v02",
+      "relax_winner_RMS_A": 0.38928974206123773,
+      "relax_winner_CN3": 0.8142857142857143,
+      "md_mean_RMS_A": 0.5316360178748889,
+      "md_mean_CN3": 0.8071428571428572,
+      "md_delta_RMS_A": 0.14234627581365117,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 60,
+      "relax_winner": "sc60_v00",
+      "relax_winner_RMS_A": 0.6487707223673844,
+      "relax_winner_CN3": 0.6617647058823529,
+      "md_mean_RMS_A": 0.7712502297240116,
+      "md_mean_CN3": 0.6323529411764706,
+      "md_delta_RMS_A": 0.12247950735662716,
+      "md_n_seeds": 2
+    },
+    {
+      "percent": 70,
+      "relax_winner": "sc70_v02",
+      "relax_winner_RMS_A": 0.8107732085941936,
+      "relax_winner_CN3": 0.5909090909090909,
+      "md_mean_RMS_A": 1.0032776957872571,
+      "md_mean_CN3": 0.696969696969697,
+      "md_delta_RMS_A": 0.19250448719306357,
+      "md_n_seeds": 2
+    }
+  ],
+  "changepoints": {
+    "relax_winner_metal_site_rms_A": {
+      "piecewise_two_segment": {
+        "breakpoint_percent": 45.0,
+        "split_at_percent": 50,
+        "sse": 0.0044095625153036146,
+        "slope_low": 0.010322519364534823,
+        "slope_high": 0.02107417332664779
+      },
+      "largest_slope_change_percent": 45.0
+    },
+    "relax_winner_oxygen_CN_3_fraction": {
+      "piecewise_two_segment": {
+        "breakpoint_percent": 55.0,
+        "split_at_percent": 60,
+        "sse": 0.0011678900896904966,
+        "slope_low": -0.004840016708437761,
+        "slope_high": -0.007085561497326198
+      },
+      "largest_slope_change_percent": 45.0
+    },
+    "md_mean_metal_site_rms_A": {
+      "piecewise_two_segment": {
+        "breakpoint_percent": 45.0,
+        "split_at_percent": 50,
+        "sse": 0.004071840365704936,
+        "slope_low": 0.00803093409427966,
+        "slope_high": 0.023582083895618413
+      },
+      "largest_slope_change_percent": 25.0
+    },
+    "md_mean_oxygen_CN_3_fraction": {
+      "piecewise_two_segment": {
+        "breakpoint_percent": 55.0,
+        "split_at_percent": 60,
+        "sse": 0.0007984180818707073,
+        "slope_low": -0.00498990264121843,
+        "slope_high": 0.0064616755793226455
+      },
+      "largest_slope_change_percent": 55.0
+    }
+  },
+  "transition_zone_percent": {
+    "low": 45.0,
+    "high": 55.0,
+    "note": "Piecewise two-segment min-SSE breakpoints across available metrics."
+  },
+  "threshold_first_crossing_percent": {
+    "relax_RMS_gt_A": 20,
+    "relax_RMS_gt_multiple_of_10pct_winner": 20,
+    "relax_CN3_lt": 30,
+    "relax_CN3_lt_90": 40,
+    "md_RMS_gt_A": 30,
+    "md_CN3_lt_90": 30,
+    "md_CN3_lt_85": 50
+  },
+  "intervals": {
+    "conservative_structural_acceptable_percent": [
+      10,
+      20,
+      30
+    ],
+    "early_deviation_percent_from_crossings": {
+      "relax_RMS_gt_A": 20,
+      "md_RMS_or_CN3": 30
+    },
+    "working_hypothesis_dft_oer_screen_percent": {
+      "low": 20,
+      "high": 40,
+      "note": "CHGNet-only; needs DFT/OER for optimum."
+    },
+    "avoid_rutile_carrier_model_percent_ge": 55
+  },
+  "recommended_sc_percent": {
+    "minimal": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "core": [
+      0,
+      10,
+      20,
+      30,
+      40
+    ],
+    "refined_breakpoint": [
+      0,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      55
+    ],
+    "full_bracket": [
+      0,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70
+    ]
+  },
+  "dft_grid_sc_percent_v00": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70
+  ],
+  "chgnet_winner_vs_dft_poscar": [
+    {
+      "percent": 10,
+      "chgnet_winner_label": "sc10_v00",
+      "chgnet_winner_variant": 0,
+      "dft_poscar": "dft_band_centers/sc10_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": true
+    },
+    {
+      "percent": 20,
+      "chgnet_winner_label": "sc20_v02",
+      "chgnet_winner_variant": 2,
+      "dft_poscar": "dft_band_centers/sc20_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": false
+    },
+    {
+      "percent": 30,
+      "chgnet_winner_label": "sc30_v00",
+      "chgnet_winner_variant": 0,
+      "dft_poscar": "dft_band_centers/sc30_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": true
+    },
+    {
+      "percent": 40,
+      "chgnet_winner_label": "sc40_v00",
+      "chgnet_winner_variant": 0,
+      "dft_poscar": "dft_band_centers/sc40_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": true
+    },
+    {
+      "percent": 50,
+      "chgnet_winner_label": "sc50_v02",
+      "chgnet_winner_variant": 2,
+      "dft_poscar": "dft_band_centers/sc50_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": false
+    },
+    {
+      "percent": 60,
+      "chgnet_winner_label": "sc60_v00",
+      "chgnet_winner_variant": 0,
+      "dft_poscar": "dft_band_centers/sc60_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": true
+    },
+    {
+      "percent": 70,
+      "chgnet_winner_label": "sc70_v02",
+      "chgnet_winner_variant": 2,
+      "dft_poscar": "dft_band_centers/sc70_v00/POSCAR",
+      "poscar_exists": true,
+      "variant_match": false
+    }
+  ],
+  "md_missing_percent": [],
+  "caveats": [
+    "Total energies are not comparable across concentrations.",
+    "MD is short (see md_summary time_ps); use trajectories for drift checks.",
+    "DFT grid uses variant 0; CHGNet MD winners may use other variants.",
+    "Structural intervals are not acidic-OER optima without Pourbaix/adsorption DFT."
+  ]
+}
